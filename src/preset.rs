@@ -137,14 +137,10 @@ fn is_absolute_local(s: &str) -> bool {
         return true;
     }
     let bytes = s.as_bytes();
-    if bytes.len() >= 3
+    bytes.len() >= 3
         && bytes[0].is_ascii_alphabetic()
         && bytes[1] == b':'
         && (bytes[2] == b'/' || bytes[2] == b'\\')
-    {
-        return true;
-    }
-    false
 }
 
 /// Find the index of `:` that starts a trailing `:<preset-name>`,
