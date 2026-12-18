@@ -41,7 +41,7 @@ clap_complete = "4.6.12"
 teravars = { version = "0.13.0", features = ["merge", "shell", "tracing"] }
 
 # Serialization
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 serde_yaml = "0.9.34"
 # `preserve_order` keeps insertion order across deserialize → mutate →
 # serialize, so merge-json (#71) leaf-replacements don't shuffle
